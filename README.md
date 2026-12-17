@@ -5,7 +5,7 @@ Each section teaches one step at a time, folds away what you know and brings it 
 
 | Section | Where | Code |
 |---|---|---|
-| Algorithms | [algo.routinerun.com](https://algo.routinerun.com/) | [routinerun/algorithms](https://github.com/routinerun/algorithms) |
+| Algorithms | [learn.routinerun.com/algorithms](https://learn.routinerun.com/algorithms/) | [routinerun/algorithms](https://github.com/routinerun/algorithms) |
 
 One page, no build: `index.html`, a picture in `img/`, and `CNAME` for the address.
 The words of every language stand in the script of the page; English stands in the markup too.

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+# Each section keeps its own sitemap
+Sitemap: https://learn.routinerun.com/algorithms/sitemap.xml
