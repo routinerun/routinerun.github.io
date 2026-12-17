@@ -10,7 +10,7 @@ Each section teaches one step at a time, folds away what you know and brings it 
 One page, no build: `index.html`, a picture in `img/`, and `CNAME` for the address.
 The words of every language stand in the script of the page; English stands in the markup too.
 
-The sections borrow ideas from the [Routine Run method](https://github.com/routinerun/routinerun/blob/main/method/method.md).
+The sections borrow ideas from the [Routine Run method](https://routinerun.com/methodology).
 The Routine Run app is not needed to learn: it can only add reminders of when to study.
 
 ## Licences
