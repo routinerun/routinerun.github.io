@@ -89,8 +89,8 @@ function show(l) {
   document.documentElement.lang = l;
   for (const e of document.querySelectorAll("[data-t]")) e.innerHTML = (WORDS[l] || {})[e.dataset.t] ?? english[e.dataset.t];
   document.title = (WORDS[l] || {}).pageTitle ?? "Learn, step by step | Routine Run";
-  // Every section opens in the same language
-  for (const a of document.querySelectorAll("a.site")) { const u = new URL(a.href); l === "en" ? u.searchParams.delete("lang") : u.searchParams.set("lang", l); a.href = u; }
+  // Every section opens in the same language, English too: a section keeps a choice of its own, and the link wins over it
+  for (const a of document.querySelectorAll("a.site")) { const u = new URL(a.href); u.searchParams.set("lang", l); a.href = u; }
   document.getElementById("lang").value = l;
 }
 show(lang);
